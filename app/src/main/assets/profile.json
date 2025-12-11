@@ -1,0 +1,9 @@
+{
+  "first_name": "Chris",
+  "last_name": "Boyd",
+  "member_id": "1234567890",
+  "plan_id": "ABC-123",
+  "group_id": "XYZ-789",
+  "er_visit_copay": "$35",
+  "max_out_of_pocket": "$1000"
+}
